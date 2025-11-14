@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp4.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Entry
+                x:Name="EntryCount"
+                Placeholder="Liczba zadan"
+                Keyboard="Numeric"
+                />
+
+            <Button 
+                Text="Generuj"
+                Clicked="GenerateTasks"   
+                />
+
+            <VerticalStackLayout
+            x:Name="List"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
